@@ -1,0 +1,112 @@
+{
+  "training_file": "unsw_test.csv",
+  "testing_file": "unsw_testing_official.csv",
+  "train_raw": {
+    "rows": 175341,
+    "columns": 45,
+    "label_counts": {
+      "1": 119341,
+      "0": 56000
+    },
+    "attack_cat_counts": {
+      "Normal": 56000,
+      "Generic": 40000,
+      "Exploits": 33393,
+      "Fuzzers": 18184,
+      "DoS": 12264,
+      "Reconnaissance": 10491,
+      "Analysis": 2000,
+      "Backdoor": 1746,
+      "Shellcode": 1133,
+      "Worms": 130
+    },
+    "missing_cells": 0,
+    "infinite_cells": 0,
+    "duplicate_rows_ignoring_id": 67601,
+    "categorical_cardinality": {
+      "proto": 133,
+      "service": 13,
+      "state": 9
+    }
+  },
+  "test_raw": {
+    "rows": 82332,
+    "columns": 45,
+    "label_counts": {
+      "1": 45332,
+      "0": 37000
+    },
+    "attack_cat_counts": {
+      "Normal": 37000,
+      "Generic": 18871,
+      "Exploits": 11132,
+      "Fuzzers": 6062,
+      "DoS": 4089,
+      "Reconnaissance": 3496,
+      "Analysis": 677,
+      "Backdoor": 583,
+      "Shellcode": 378,
+      "Worms": 44
+    },
+    "missing_cells": 0,
+    "infinite_cells": 0,
+    "duplicate_rows_ignoring_id": 26387,
+    "categorical_cardinality": {
+      "proto": 131,
+      "service": 13,
+      "state": 7
+    }
+  },
+  "clean": {
+    "training_rows_before": 175341,
+    "duplicates_removed": 74301,
+    "heldout_category": "Worms",
+    "heldout_rows_removed": 121
+  },
+  "train_clean": {
+    "rows": 100919,
+    "columns": 45,
+    "label_counts": {
+      "0": 51815,
+      "1": 49104
+    },
+    "attack_cat_counts": {
+      "Normal": 51815,
+      "Exploits": 18721,
+      "Fuzzers": 14889,
+      "Reconnaissance": 6422,
+      "Generic": 3924,
+      "DoS": 3004,
+      "Shellcode": 1089,
+      "Analysis": 542,
+      "Backdoor": 513
+    },
+    "missing_cells": 0,
+    "infinite_cells": 0,
+    "duplicate_rows_ignoring_id": 0,
+    "categorical_cardinality": {
+      "proto": 133,
+      "service": 13,
+      "state": 9
+    }
+  },
+  "classes_task_b": [
+    "Normal",
+    "Analysis",
+    "Backdoor",
+    "DoS",
+    "Exploits",
+    "Fuzzers",
+    "Generic",
+    "Reconnaissance",
+    "Shellcode"
+  ],
+  "split": {
+    "train_rows": 80735,
+    "val_rows": 20184,
+    "test_rows": 82332,
+    "encoded_features": 59,
+    "numeric_features": 39,
+    "onehot_features": 20
+  }
+}
