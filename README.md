@@ -132,15 +132,43 @@ Hanya 10 fitur importance teratas LSTM (`swin`, `sttl`, `tcprtt`, `ct_state_ttl`
 
 ## Gambar
 
-| Berkas | Isi |
-|---|---|
-| `g9/figures/training_curve.png` | Kurva loss pelatihan LSTM |
-| `g9/figures/class_balance.png` | Distribusi kelas |
-| `g9/figures/confusion_taskA.png` | Confusion matrix Task A |
-| `g9/figures/confusion_taskB.png` | Confusion matrix Task B |
-| `g9/figures/importance.png` | Perbandingan feature importance |
-| `g9/notebooks/figures/feature_importance.png` | Importance yang dihitung ulang notebook |
-| `g9/notebooks/figures/task_b_confusion_matrices.png` | Confusion matrix Task B dari notebook |
+### Kurva pelatihan LSTM
+
+Kurva loss training dan validation selama 40 epoch.
+
+![Kurva loss pelatihan LSTM](g9/figures/training_curve.png)
+
+### Distribusi kelas
+
+Sebaran kelas pada partisi training dan testing.
+
+![Distribusi kelas](g9/figures/class_balance.png)
+
+### Confusion matrix Task A
+
+Deteksi biner Normal vs Attack pada partisi testing resmi.
+
+![Confusion matrix Task A](g9/figures/confusion_taskA.png)
+
+### Confusion matrix Task B
+
+Klasifikasi 9 kelas; Worms tidak termasuk kelas model.
+
+![Confusion matrix Task B](g9/figures/confusion_taskB.png)
+
+### Feature importance
+
+Perbandingan permutation importance LSTM dengan gini importance Decision Tree.
+
+![Perbandingan feature importance](g9/figures/importance.png)
+
+### Hasil yang dihitung ulang notebook
+
+Notebook menghitung ulang importance dan confusion matrix Task B; kedua gambar ini ditulis ke `g9/notebooks/figures/`.
+
+![Feature importance hasil hitung ulang notebook](g9/notebooks/figures/feature_importance.png)
+
+![Confusion matrix Task B hasil hitung ulang notebook](g9/notebooks/figures/task_b_confusion_matrices.png)
 
 ## Struktur repo
 
